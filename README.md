@@ -1,0 +1,2 @@
+# Muzix
+Muzix Music Player
